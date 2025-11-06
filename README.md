@@ -1,25 +1,25 @@
 # School-Docker-Swarm-Cluster
 
-- install ssh
+1. install ssh
   - ```BASH
     apt install openssh-server -y
     ```
-- install curl
+2. install curl
   - ```BASH
     apt install curl -y
     ```
-- install docker
+3. install docker
   - ```BASH
     curl -fsSL https://get.docker.com -o get-docker.sh
     sh get-docker.sh
     ```
-- repeat on all nodes
+4. repeat steps 1 to 3 on all nodes
 
-- install docker swarm on master node
+5. install docker swarm on master node
   - ```BASH
     docker swarm init --advertise-addr <MANAGER-IP>
     ```
-- add worker nodes
+6. add worker nodes
   - ```BASH
     docker swarm join --token SWMTKN-1-<token> <MANAGER-IP>:2377
     ```
