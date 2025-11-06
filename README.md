@@ -15,7 +15,7 @@
     ```
 4. repeat steps 1 to 3 on all nodes
 
-5. install docker swarm on master node
+5. install docker swarm on manager node
   - ```BASH
     docker swarm init --advertise-addr <MANAGER-IP>
     ```
